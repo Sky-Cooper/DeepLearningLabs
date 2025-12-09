@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+houmada_venv/
+Lib/
+Include/
+Scripts/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
